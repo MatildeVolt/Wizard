@@ -2,7 +2,7 @@ import Link from 'next/link';
 
 export const Footer = () => {
     return (
-        <footer className="w-full bg-primary text-white border-t-4 border-black font-bold py-8 px-4 mt-auto">
+        <footer className="w-full bg-electric text-white border-t-4 border-black font-bold py-8 px-4 mt-auto">
             <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
                 {/* Generic Logo / Brand */}
                 <div className="flex flex-col items-center md:items-start space-y-2">

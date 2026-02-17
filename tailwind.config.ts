@@ -14,6 +14,7 @@ const config: Config = {
                 success: "#00ff00", // Neon Green
                 background: "#ffffff", // White
                 surface: "#f2f2f2", // Light Grey
+                electric: "#2934D0", // Electric Blue
             },
             fontFamily: {
                 sans: ["var(--font-inter)", "sans-serif"],
